@@ -1,0 +1,255 @@
+{
+  "species": {
+    "javan rhino": {
+      "name": "Javan Rhino",
+      "population": 18,
+      "status": "Critically Endangered",
+      "threats": [
+        "Poaching",
+        "Habitat loss"
+      ],
+      "location": "Southeast Asia",
+      "funding_mm": null,
+      "migration_data": null
+    },
+    "northern white rhino": {
+      "name": "Northern White Rhino",
+      "population": 0,
+      "status": "Critically Endangered",
+      "threats": [
+        "Poaching",
+        "Collapse"
+      ],
+      "location": "Africa",
+      "funding_mm": null,
+      "migration_data": null
+    },
+    "black rhino": {
+      "name": "Black Rhino",
+      "population": 3142,
+      "status": "Critically Endangered",
+      "threats": [
+        "Poaching",
+        "Habitat loss"
+      ],
+      "location": "Sub-Saharan Africa",
+      "funding_mm": null,
+      "migration_data": null
+    },
+    "sumatran rhino": {
+      "name": "Sumatran Rhino",
+      "population": 30,
+      "status": "Critically Endangered",
+      "threats": [
+        "Poaching",
+        "Isolation"
+      ],
+      "location": "Southeast Asia",
+      "funding_mm": null,
+      "migration_data": null
+    },
+    "red-fronted macaw": {
+      "name": "Red-fronted Macaw",
+      "population": 134,
+      "status": "Critically Endangered",
+      "threats": [
+        "Trapping",
+        "Deforestation"
+      ],
+      "location": "South America",
+      "funding_mm": null,
+      "migration_data": null
+    },
+    "lion-tailed macaque": {
+      "name": "Lion-tailed Macaque",
+      "population": 4000,
+      "status": "Endangered",
+      "threats": [
+        "Habitat fragmentation"
+      ],
+      "location": "South Asia",
+      "funding_mm": null,
+      "migration_data": null
+    },
+    "wildebeest": {
+      "name": "Wildebeest",
+      "population": 1500000,
+      "status": "Least Concern",
+      "threats": [],
+      "location": "East Africa",
+      "funding_mm": null,
+      "migration_data": {
+        "distance_km": 3000.0,
+        "route": "East Africa seasonal migration",
+        "seasonal": true
+      }
+    },
+    "zebra": {
+      "name": "Zebra",
+      "population": 150000,
+      "status": "Least Concern",
+      "threats": [],
+      "location": "S/E Africa",
+      "funding_mm": null,
+      "migration_data": {
+        "distance_km": 2500.0,
+        "route": "Southern and Eastern Africa seasonal migration",
+        "seasonal": true
+      }
+    },
+    "pronghorn": {
+      "name": "Pronghorn",
+      "population": 30000,
+      "status": "Least Concern",
+      "threats": [],
+      "location": "North America",
+      "funding_mm": null,
+      "migration_data": {
+        "distance_km": 1500.0,
+        "route": "North America seasonal migration",
+        "seasonal": true
+      }
+    },
+    "caribou": {
+      "name": "Caribou",
+      "population": 125000,
+      "status": "Vulnerable",
+      "threats": [
+        "Climate Change"
+      ],
+      "location": "Arctic regions",
+      "funding_mm": null,
+      "migration_data": {
+        "distance_km": 5000.0,
+        "route": "Arctic regions seasonal migration",
+        "seasonal": true
+      }
+    },
+    "guanaco": {
+      "name": "Guanaco",
+      "population": 300,
+      "status": "Least Concern",
+      "threats": [],
+      "location": "Andes",
+      "funding_mm": null,
+      "migration_data": {
+        "distance_km": 800.0,
+        "route": "Andes seasonal migration",
+        "seasonal": true
+      }
+    },
+    "asian elephant": {
+      "name": "Asian Elephant",
+      "population": null,
+      "status": "Endangered",
+      "threats": [
+        "Habitat loss and fragmentation",
+        "Poaching"
+      ],
+      "location": "Southeast Asia",
+      "funding_mm": 38.3,
+      "migration_data": null
+    },
+    "african elephant": {
+      "name": "African Elephant",
+      "population": null,
+      "status": "Endangered",
+      "threats": [
+        "Poaching",
+        "Habitat loss and fragmentation"
+      ],
+      "location": "Sub-Saharan Africa",
+      "funding_mm": 29.3,
+      "migration_data": null
+    },
+    "giant panda": {
+      "name": "Giant Panda",
+      "population": null,
+      "status": "Vulnerable",
+      "threats": [
+        "Habitat loss and fragmentation"
+      ],
+      "location": "East Asia",
+      "funding_mm": 22.1,
+      "migration_data": null
+    },
+    "african lion": {
+      "name": "African Lion",
+      "population": null,
+      "status": "Vulnerable",
+      "threats": [
+        "Habitat loss and fragmentation",
+        "Poaching"
+      ],
+      "location": "Sub-Saharan Africa",
+      "funding_mm": 18.7,
+      "migration_data": null
+    },
+    "arabian oryx": {
+      "name": "Arabian Oryx",
+      "population": 1000,
+      "status": "Vulnerable",
+      "threats": [],
+      "location": "Middle East",
+      "funding_mm": null,
+      "migration_data": null
+    },
+    "california condor": {
+      "name": "California Condor",
+      "population": 500,
+      "status": "Critically Endangered",
+      "threats": [
+        "Lead ammunition",
+        "Habitat fragmentation"
+      ],
+      "location": "North America",
+      "funding_mm": null,
+      "migration_data": null
+    },
+    "humpback whale": {
+      "name": "Humpback Whale",
+      "population": 25000,
+      "status": "Least Concern",
+      "threats": [],
+      "location": "Global Oceans",
+      "funding_mm": null,
+      "migration_data": null
+    }
+  },
+  "funding": {
+    "global_gap_min_billions": 1.6,
+    "global_gap_max_billions": 397.2,
+    "distribution_percent": {
+      "Vertebrates": 82.9,
+      "Mammals": 45.2,
+      "Birds": 22.1,
+      "Reptiles": 8.9,
+      "Amphibians": 4.8,
+      "Fish": 1.9,
+      "Invertebrates": 13.2,
+      "Plants": 3.9
+    }
+  },
+  "threat_stats": {
+    "habitat loss and fragmentation": {
+      "severity": 0.9,
+      "global_impact": "65-70%"
+    },
+    "hunting and poaching": {
+      "severity": 0.8,
+      "global_impact": "30-40%"
+    },
+    "climate change": {
+      "severity": 0.7,
+      "global_impact": "20-30%"
+    },
+    "pollution and environmental degradation": {
+      "severity": 0.6,
+      "global_impact": "25-35%"
+    },
+    "invasive species": {
+      "severity": 0.5,
+      "global_impact": "15-25%"
+    }
+  }
+}
